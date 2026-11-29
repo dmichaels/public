@@ -71,6 +71,7 @@
   1. <a href="https://www.amazon.com/Most-Elegant-Equation-Euler%C2%92s-Mathematics/dp/0465093779/" target="_top">A Most Elegant Equation: Euler's Formula and the Beauty of Mathematics (David Stipp)</a> _2026-11-27_
   1. <a href="https://www.amazon.com/Going-Infinite-Rise-Fall-Tycoon/dp/132410581X" target="_top">Going Infinite: The Rise and Fall of a New Tycoon (Michael Lewis)</a> _2026-11-28_
   1. <a href="https://www.amazon.com/Mathematicians-Apology-Canto-Classics/dp/110760463X" target="_top">A Mathematician's Apology (G.H. Hardy)</a> _... in progress ..._
+  1. <a href="https://www.amazon.com/Music-Primes-Searching-Greatest-Mathematics/dp/0062064010" target="_top">The Music of Primes: Searching to Solve the Greatest Mystery in Mathematics (Marcus du Sautoy)</a> _... on deck ..._
 
 **2025**:
   1. <a href="https://www.amazon.com/Edge-Art-Risking-Everything/dp/1594204128/" target="_top">On the Edge (Nate Silver)</a> _2025-01-04_
