@@ -1,7 +1,6 @@
 <a href="read.md">Books Read</a>&nbsp;&nbsp;|&nbsp;&nbsp;**Books To Read**&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<a href="favorites.md">Some Favorites</a>
 
   1. <a href="https://www.amazon.com/dp/0141981628" target="_top">The Worm at the Core: On the Role of Death in Life (Sheldon Solomon)</a>
-  1. <a href="https://www.amazon.com/Music-Primes-Searching-Greatest-Mathematics/dp/0062064010" target="_top">The Music of Primes: Searching to Solve the Greatest Mystery in Mathematics (Marcus du Sautoy)</a>
   1. <a href="https://www.amazon.com/dp/1324131659" target="_top">Blockers: Rebels in the Deep State (Michael Lewis)</a>
   1. <a href="https://www.amazon.com/Origins-Political-Order-Prehuman-Revolution/dp/0374533229" target="_top">The Origins of Political Order: From Prehuman Times to the French Revolution (Francis Fukuyama)</a>
   1. <a href="https://www.amazon.com/East-Eden-John-Steinbeck-Centennial/dp/0142004235/" target="_top">East of Eden (John Steinbeck)</a> &#128214;
