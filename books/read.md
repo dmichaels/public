@@ -76,7 +76,7 @@
   1. <a href="https://www.amazon.com/Mathematical-Experience-Phillip-J-Davis/dp/0395929687" target="_top">The Mathematical Experience (Philip J. Davis & Reuben Hersh)</a> _2026-12-15_
   1. <a href="https://www.amazon.com/Right-Oblivion-Privacy-Good-Life/dp/067430490X/" target="_top">The Right to Oblivion: Privacy and the Good Life (Lowry Pressly)</a> _2026-12-19_
   1. <a href="https://www.amazon.com/Prime-Obsession-Bernhard-Greatest-Mathematics/dp/0452285259" target="_top">Prime Obsession: Bernhard Riemann and the Greatest Unsolved Problem in Mathematics (John Derbyshire)</a> _2026-12-23_
-  1. <a href="https://www.amazon.com/Man-Who-Loved-Only-Numbers/dp/0786884061" target="_top">The Man Who Loved Only Numbers: The Story of Paul Erdős and the Search for Mathematical Truth (Paul Hoffman)</a> _... in progress ..._
+  1. <a href="https://www.amazon.com/Man-Who-Loved-Only-Numbers/dp/0786884061" target="_top">The Man Who Loved Only Numbers: The Story of Paul Erdős and the Search for Mathematical Truth (Paul Hoffman)</a> _2026-12-24_
 
 **2025**:
   1. <a href="https://www.amazon.com/Edge-Art-Risking-Everything/dp/1594204128/" target="_top">On the Edge (Nate Silver)</a> _2025-01-04_
