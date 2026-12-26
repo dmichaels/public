@@ -1,5 +1,8 @@
 **Books Read**&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<a href="toread.md">Books To Read</a>&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<a href="favorites.md">Some Favorites</a>
 
+**2027**:
+  1. <a href="https://www.amazon.com/dp/1451677618" target="_top">The Making of the Atomic Bomb: 25th Anniversary Edition (Richard Rhodes)</a> _... in progress ..._
+
 **2026**:
   1. <a href="https://www.amazon.com/dp/0300233744" target="_top">The Master of Contradictions: Thomas Mann and the Making of "The Magic Mountain" (Morten Høi Jensen)</a> _2026-01-04_
   1. <a href="https://www.amazon.com/War-That-Ended-Peace-Road/dp/0812980662/" target="_top">The War that Ended Peace: The Road to 1914 (Margaret MacMillan)</a> _2026-02-25_
